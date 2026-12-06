@@ -12,5 +12,25 @@ export default defineConfig({
       include: ['tests/**/*.spec-d.ts'],
       tsconfig: './tsconfig.spec.json',
     },
+    projects: [
+      {
+        test: {
+          name: 'unit',
+          include: ['tests/unit/**/*.spec.ts'],
+        },
+      },
+      {
+        test: {
+          name: 'e2e',
+          include: ['tests/e2e/**/*.e2e.spec.ts'],
+        },
+      },
+      {
+        test: {
+          name: 'regression',
+          include: ['tests/regression/**/*.regression.spec.ts'],
+        },
+      },
+    ],
   },
 })
