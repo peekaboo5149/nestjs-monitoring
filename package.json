@@ -70,6 +70,7 @@
     "@types/node": "^26.6.11",
     "@types/supertest": "^7.2.1",
     "@willsoto/nestjs-prometheus": "^7.0.0",
+    "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
     "oxlint": "^1.96.0",
     "prettier": "^3.10.2",
